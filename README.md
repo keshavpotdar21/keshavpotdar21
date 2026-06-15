@@ -1,7 +1,7 @@
 <div align='center'>
 
 ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=ubuntu&color=16A085&center=true&lines=I&#39;m+<Keshav/>;Full+Stack+Developer;Programming+Since+9th+Grade;Enthusiastic+Young+Programmer)
-
+</div>
 
 # 💫 About Me:
 🌱 About Me<br><br>🔭 I’m currently working on<br>Building frontend web projects using HTML, CSS, JavaScript, and exploring React to strengthen my practical development skills.<br><br>👯 I’m looking to collaborate on<br>Beginner–to–intermediate web development projects, college tech initiatives, and open-source learning projects.<br><br>🤝 I’m looking for help with<br>Advanced JavaScript concepts, React best practices, and understanding real-world project architecture.<br><br>🌱 I’m currently learning<br>Frontend development, problem-solving, and core concepts of software engineering as part of my B.E. in Information Science & Engineering.<br><br>💬 Ask me about<br>Web development basics, student projects, learning resources for beginners, and college tech activities.<br><br>⚡ Fun fact<br>I enjoy learning by building real projects and actively take part in events, volunteering, and team activities 🚀
