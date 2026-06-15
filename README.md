@@ -1,3 +1,5 @@
+<div align='center'>
+
 ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=ubuntu&color=16A085&center=true&lines=I&#39;m+<Keshav/>;Full+Stack+Developer;Programming+Since+9th+Grade;Enthusiastic+Young+Programmer)
 
 
